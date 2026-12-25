@@ -1,0 +1,37 @@
+name: Something looks or behaves wrong
+description: No crash, but the picture, sound, a tool, a window or the simulation is wrong.
+labels: [bug]
+body:
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which download
+      options: ["Windows 64-bit (modern)", "Windows 32-bit (baseline)", "Linux (beta)"]
+    validations: {required: true}
+  - type: input
+    id: release
+    attributes: {label: Release number, placeholder: "1.0"}
+    validations: {required: true}
+  - type: input
+    id: pc
+    attributes:
+      label: Your PC
+      description: System version, graphics card, resolution and display scale.
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what should happen
+      description: Steps to see it, with a screenshot where you can. Name the city and zoom level if it matters.
+    validations: {required: true}
+  - type: dropdown
+    id: original
+    attributes:
+      label: Does the original SimCity 4.exe do the same
+      options: ["No, the original is fine", "Yes, the original does it too", "Not tried"]
+    validations: {required: true}
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods
+      description: None, or the main ones. Attach SC4A-features.log if DLL mods are installed.

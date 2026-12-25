@@ -1,0 +1,71 @@
+# Alpaca
+
+Alpaca is a free and open port of SimCity 4 Deluxe, rebuilt from scratch for stability, compatibility and quality of life.
+
+**Alpaca contains none of the original game's code or data.** You need your own copy of SimCity 4 Deluxe 1.1.641 from GOG or Steam. The installer builds the program on your PC from that copy and puts it beside the original, which stays untouched. Your cities, regions and plugins work in both.
+
+## Download
+
+Get the newest release from the [Releases page](https://github.com/Ogrueb/SC4-Alpaca/releases).
+
+| Download | For | What it is |
+| --- | --- | --- |
+| Windows, 64-bit (modern) | Most players | Any resolution, borderless full screen, UI scale, Vulkan, crash guards, new features |
+| Windows, 32-bit (baseline) | Comparing with the original, other DLL mods, PCs without Vulkan | Behaves like the original 1.1.641, bugs included; DirectX 7 and software rendering |
+| Linux, 64-bit (beta) | Linux players | The modern build as a native program, no Wine. Beta: not yet tried on real hardware |
+
+The two Windows builds can be installed side by side. They share your cities and plugins, and each keeps its own settings.
+
+The installers are not signed. Windows shows "Windows protected your PC": choose **More info**, then **Run anyway**. Each release lists the SHA-256 of its files so you can check your download first.
+
+## What you need
+
+- SimCity 4 Deluxe 1.1.641 from GOG or Steam, installed. Disc copies and other versions are not supported yet.
+- Windows 10 or 11 (64-bit), or a 64-bit Linux from 2022 or newer.
+- For the 64-bit builds, a graphics driver with Vulkan.
+
+## Install and play
+
+1. Unpack the download into a folder of its own.
+2. Windows: double-click `install.cmd`. Linux: run `./install.sh`.
+3. Start `SC4A.exe` (32-bit build: `SC4A-32.exe`, Linux: `SC4A`) from the game's `Apps` folder.
+
+`README.txt` inside each download has the full steps, the settings file and what to do when something goes wrong.
+
+## What is different from the original
+
+- **Fewer crashes.** The 64-bit builds guard the original's known crashes and write an emergency save of your city if one still happens.
+- **Modern display.** Any resolution, widescreen, borderless full screen, a UI scale, and the city drawn at your screen's true resolution.
+- **Community fixes built in.** The fixes players install as DLL mods today are part of the program and on by default.
+- **Mod features built in.** The features of NAM, Submenus, More Building Styles and other common DLL mods switch on when their DLL is in your Plugins folder. Plugin files (`.dat`, `.SC4Lot`, `.SC4Model`, `.SC4Desc`) work as before.
+- **Extras.** Realistic bridge and power line shadows, longer holiday effects, cars making real trips, optional longer-lasting traffic, no frame-rate cap, faster loading and saving.
+- **An interface for new mods.** Both builds, the 64-bit one included, load plugins written for Alpaca's [extension interface](EXTENSION-INTERFACE.md). It is experimental. The 64-bit build cannot load the existing DLL mods, which patch the original exe.
+- **Old online code off.** The game's 2003 network code is switched off.
+- **A faithful mode.** One switch makes everything behave as the original would with your installed DLLs.
+
+The extras, the fixes and the mod features are optional: each has a switch in the settings file, listed in `README.txt`. The [release notes](https://github.com/Ogrueb/SC4-Alpaca/releases/latest) have the full list.
+
+## Help and bug reports
+
+- [Known issues](KNOWN-ISSUES.md)
+- [How to report a problem](SUPPORT.md), then [open an issue](https://github.com/Ogrueb/SC4-Alpaca/issues/new/choose)
+- [Built-in mods](BUILT-IN-MODS.md): every DLL mod whose features are part of Alpaca
+- [Extension interface](EXTENSION-INTERFACE.md): for mod authors, how a DLL mod can work with Alpaca
+- [Roadmap](ROADMAP.md): what is planned after 1.0
+
+## Source code
+
+Alpaca is built from the source of **Project Vicuña**, which is free software under GPL-3.0-or-later. Each release names the Vicuña version it was built from (Alpaca 1.0 is built from Project Vicuña 1.0). To read, build or change the code, go to [Project Vicuña](https://gitlab.com/GlassBridge/project_vicuna). This repository holds only the releases, the player documents and the issue tracker, which also takes reports about building from source.
+
+The downloads bundle third-party tools and libraries (LLVM's linker, Python, SDL 3, scvk); their licences are inside each download.
+
+## Acknowledgements
+
+- **The plugin authors** whose work is built into Alpaca: nsgomez (SC4Fix), Null 45 (0xC0000054), memo33, caspervg, Spamoidutout, the NAM Team and the CAM Team. See [Built-in mods](BUILT-IN-MODS.md) for what each one gave.
+- **The Simtropolis members** who shared their cities and regions, which gave great test cases for bugs and performance testing.
+- **The SimCity 4 community**, which has kept this game alive, documented and worth playing for more than twenty years.
+- **Anthropic**, for the extra tokens that brought the work to completion by the end of 2026.
+
+## Not affiliated
+
+SimCity is a trademark of Electronic Arts. Alpaca and Project Vicuña are not made, endorsed or supported by Electronic Arts or Maxis.

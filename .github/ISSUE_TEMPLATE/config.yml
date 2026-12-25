@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Known issues
+    url: https://github.com/Ogrueb/SC4-Alpaca/blob/main/KNOWN-ISSUES.md
+    about: Check here first. Your problem may already be listed with a workaround.
+  - name: Changing the code
+    url: https://gitlab.com/GlassBridge/project_vicuna
+    about: Alpaca's source is Project Vicuña. Send code changes there as merge requests. Report build problems here.

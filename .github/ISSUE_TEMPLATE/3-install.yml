@@ -1,0 +1,35 @@
+name: The installer failed
+description: The installer stopped, refused your game, or the program is missing afterwards.
+labels: [installer]
+body:
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which download
+      options: ["Windows 64-bit (modern)", "Windows 32-bit (baseline)", "Linux (beta)"]
+    validations: {required: true}
+  - type: input
+    id: release
+    attributes: {label: Release number, placeholder: "1.0"}
+    validations: {required: true}
+  - type: dropdown
+    id: copy
+    attributes: {label: Your game copy, options: [GOG, Steam, Other]}
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes:
+      label: Where the game is installed
+      placeholder: "D:\\Games\\SimCity 4 Deluxe"
+  - type: textarea
+    id: message
+    attributes:
+      label: What the installer said
+      description: The last lines in its window, or a screenshot.
+    validations: {required: true}
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log files
+      description: Drag in install.log and install.json from the SC4A folder beside the installer.
+    validations: {required: true}

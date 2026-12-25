@@ -1,0 +1,50 @@
+name: The game crashed or froze
+description: The game closed, froze or showed a crash message.
+labels: [crash]
+body:
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which download
+      options: ["Windows 64-bit (modern)", "Windows 32-bit (baseline)", "Linux (beta)"]
+    validations: {required: true}
+  - type: input
+    id: release
+    attributes: {label: Release number, placeholder: "1.0"}
+    validations: {required: true}
+  - type: dropdown
+    id: copy
+    attributes: {label: Your game copy, options: [GOG, Steam]}
+    validations: {required: true}
+  - type: input
+    id: pc
+    attributes:
+      label: Your PC
+      description: System version, graphics card, resolution and display scale.
+      placeholder: "Windows 11, Radeon RX 6600, 2560x1440 at 125 %"
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing when it crashed
+      description: Which city, which tool or window, and whether it happens every time.
+    validations: {required: true}
+  - type: textarea
+    id: report
+    attributes:
+      label: Crash report
+      description: Drag in the newest file from Documents\SimCity 4\Exception Reports. For a start-up crash on the 64-bit build, add scvk.log from the Apps folder.
+    validations: {required: true}
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods
+      description: None, or the main ones. Attach SC4A-features.log if DLL mods are installed.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checked
+      options:
+        - label: I read the known issues and searched the open issues.
+          required: true
+        - label: The original SimCity 4.exe does not crash at the same step (leave empty if untried).

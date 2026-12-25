@@ -1,0 +1,27 @@
+name: Feature request
+description: Something you would like Alpaca to do or to support.
+labels: [request]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like
+      description: One request per issue. Say what you want to be able to do, not only how.
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you
+      description: What you do today instead, and any mod that already does something similar.
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which build is it for
+      options: ["64-bit modern builds (Windows and Linux)", "32-bit baseline", "All", "Not sure"]
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checked
+      options:
+        - label: I looked at the roadmap and searched the open issues for the same request.
+          required: true
