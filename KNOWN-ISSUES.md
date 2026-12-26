@@ -16,6 +16,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 
 | Issue | What to do |
 | --- | --- |
+| Raising the ground beside a road that crosses a deep pit can crash the game. Found in testing, not yet on Windows. The 32-bit build did not show it | Save before terraforming beside such a road. A fix is planned for 1.0.2 |
 | Existing DLL mods do not load. Only the [built-in list](BUILT-IN-MODS.md) works, and plugins written for the [extension interface](EXTENSION-INTERFACE.md) | A DLL mod that uses only the game's own plugin interface, such as SC4 Time Control or More Demand Info, loads in the 32-bit build. A DLL mod that patches the original program does nothing in either build unless it is on the built-in list: keep the original game for those |
 | Menus and text are stretched at UI scales above 100 %, not redrawn sharp | Use 100 % for the sharpest UI |
 | On a 1920x1080 screen the UI scale stops at 150 % | Nothing |
