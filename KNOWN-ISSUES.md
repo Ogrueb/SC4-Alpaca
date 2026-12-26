@@ -43,6 +43,12 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | The game can rarely crash while leaving a city for the region screen. Seen once in five runs of one test, after the city had been saved, and never in 34 sessions on real Windows. The cause is not known yet | Start the game again; the city was saved before the crash when it was seen. If Exception Reports holds a new file, please send it. A fix is planned for 1.0.1 |
 | The hardware renderer (DirectX 7) can run poorly on some modern PCs, as the original does: on one laptop with integrated AMD graphics, at 1024x768 full screen, it was level with the original game, and the software renderer was faster when zoomed in (60 frames a second against 39 to 47). In a window, Alpaca changed zoom at about half the original’s speed in one run each; the cause is not known. Larger sizes were not timed | Choose Renderer: Software in Graphics Options, or use the 64-bit build |
 
+## Linux beta
+
+| Issue | What to do |
+| --- | --- |
+| With about 950 or more files in the Plugins folders, the region opens without its terrain and cities, and the screen can stay black longer at the start. In 1.0 and 1.0.1. Found in testing without a real graphics card | Start the game from the `Apps` folder with `ulimit -n $(ulimit -Hn); ./SC4A`. Do not save a city if the region opens without its terrain. A fix is planned for 1.0.2 |
+
 ## Both builds
 
 | Issue | What to do |
