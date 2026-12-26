@@ -17,7 +17,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | Issue | What to do |
 | --- | --- |
 | Roads that end up high above the ground, such as beside or across a very deep pit, can crash the game when the road is built or the ground near it is changed. Seen in testing when ground was raised beside roads next to 60 m deep pits; not yet confirmed on Windows. The 32-bit build is not affected | Save before building or terraforming there. A fix is planned for 1.0.2 |
-| Existing DLL mods do not load. Only the [built-in list](BUILT-IN-MODS.md) works, and plugins written for the [extension interface](EXTENSION-INTERFACE.md) | A DLL mod that uses only the game's own plugin interface, such as SC4 Time Control or More Demand Info, loads in the 32-bit build. A DLL mod that patches the original program does nothing in either build unless it is on the built-in list: keep the original game for those |
+| A DLL mod that is not on the [built-in list](BUILT-IN-MODS.md) does nothing. The features of the mods on the list (NAM, Submenus, More Building Styles and others, 30 in all) work | A DLL mod that uses only the game's own plugin interface, such as SC4 Time Control or More Demand Info, loads in the 32-bit build. Keep the original game for other DLL mods |
 | Menus and text are stretched at UI scales above 100 %, not redrawn sharp | Use 100 % for the sharpest UI |
 | On a 1920x1080 screen the UI scale stops at 150 % | Nothing |
 | Only the primary monitor is used | Make the desired monitor primary |
@@ -38,7 +38,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | Issue | What to do |
 | --- | --- |
 | It crashes where the original crashes, apart from the built-in community fixes | Use the 64-bit build |
-| DLL mods that patch the original program do nothing unless they are on the [built-in list](BUILT-IN-MODS.md). Only DLL mods that use the game's own plugin interface alone load, such as SC4 Time Control and More Demand Info | Keep the original game for other patching DLL mods |
+| A DLL mod that is not on the [built-in list](BUILT-IN-MODS.md) does nothing, unless it uses only the game's own plugin interface, such as SC4 Time Control and More Demand Info. The features of the mods on the list work | Keep the original game for other DLL mods |
 | The original’s 32-bit memory limit applies | Use the 64-bit build for very large plugin folders |
 | The game can rarely crash while leaving a city for the region screen. Seen once in five runs of one test, after the city had been saved, and never in 34 sessions on real Windows. The cause is not known yet | Start the game again; the city was saved before the crash when it was seen. If Exception Reports holds a new file, please send it. A fix is planned for 1.0.1 |
 | The hardware renderer (DirectX 7) can run poorly on some modern PCs, as the original does: on one laptop with integrated AMD graphics, at 1024x768 full screen, it was level with the original game, and the software renderer was faster when zoomed in (60 frames a second against 39 to 47). In a window, Alpaca changed zoom at about half the original’s speed in one run each; the cause is not known. Larger sizes were not timed | Choose Renderer: Software in Graphics Options, or use the 64-bit build |
@@ -53,6 +53,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 
 | Issue | What to do |
 | --- | --- |
+| A built-in mod feature stays off when its DLL sits in a subfolder of Plugins | Put the DLL and its ini file at the top level of Plugins. `SC4A-features.log` shows which features are on |
 | The window’s close button does nothing on the region screen | Quit from the menu |
 | The two “Internet Options” buttons on the region screen do nothing | Nothing; the sites are gone |
 | First start asks for your options again | Set them once |

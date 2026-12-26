@@ -1,6 +1,8 @@
 # Built-in mods
 
-DLL mods patch the original `SimCity 4.exe` and cannot patch Alpaca. Alpaca has the features of the DLLs below built in instead. This is the complete list for Alpaca 1.0.1. The 64-bit build loads none of the existing DLL mods. The 32-bit build also loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Most DLL mods patch the original program instead: in either build they do nothing unless they are on the built-in list, so keep the original game for those. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
+**The features of the DLL mods on this page work in Alpaca, in both builds.** Keep your Plugins folder as it is. Alpaca does not run the DLL files, which patch the original `SimCity 4.exe`; it has their features built in and switches them on as described below. This is the complete list for Alpaca 1.0.1.
+
+A DLL mod that is not on this page does nothing in Alpaca, with one exception: the 32-bit build loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Keep the original game for the rest. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
 
 `SC4A-features.log` in `Documents\SimCity 4` (32-bit build: `SC4A-32-features.log`) lists every built-in feature at each start, on or off, with the reason.
 
@@ -26,7 +28,7 @@ These are on whether or not the DLL is in your Plugins folder. You do not need t
 
 ## On when the DLL is in Plugins: features
 
-Leave the DLL and its ini file in your Plugins folder. Alpaca sees the file, switches its own copy of the feature on and reads the DLL’s ini settings.
+Leave the DLL and its ini file at the top level of your Plugins folder, where its installer put it (a DLL in a subfolder is not found in 1.0.1). Alpaca sees the file, switches its own copy of the feature on and reads the DLL’s ini settings.
 
 | DLL | What Alpaca has built in | Author and source |
 | --- | --- | --- |
