@@ -64,7 +64,7 @@ The sample plugin shows the rest in about 120 lines: a hook that widens which bu
 
 ## Install and load
 
-- Put the DLL in the top level of a Plugins folder (the game's or the one in `Documents\SimCity 4`), like a DLL mod for the original. Subfolders are not scanned for DLLs.
+- Put the DLL in the top level of a Plugins folder (the game's or the one in `Documents\SimCity 4`), like a DLL mod for the original. Plugins in subfolders are not loaded.
 - Alpaca reads the DLL file's export names before it loads anything. A DLL that exports `sc4d_plugin_query` is treated as a plugin for this interface.
 - It then loads the plugin, calls `sc4d_plugin_query`, checks the version (see "Versions") and calls `sc4d_plugin_start` once, after the game's framework is up and before the `APP_POST_INIT` hook.
 - `<name>.ini` beside the DLL with `[Admin] Enabled=false` disables a plugin, the same rule DLL mods use today.

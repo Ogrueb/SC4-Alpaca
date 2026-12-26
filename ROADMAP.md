@@ -11,7 +11,6 @@ Alpaca 1.0 is the first release: a faithful 32-bit baseline, a 64-bit modern bui
 ## Compatibility
 
 - **More releases of the game.** 1.0 accepts SimCity 4 Deluxe 1.1.641 from GOG and Steam. Other releases of 1.1.641 can be added when someone provides the program file to check.
-- **Better Trains.** Built-in support for the features of the Better Trains DLL mod, as for the other common DLL mods.
 - **Extension interface, version 1.** 1.0 ships a preview of a stable interface that lets mods add features without patching the program by address. Next: review it with mod authors, then freeze version 1.
 - **More hardening against broken files.** Extend the malformed-input testing from plugin, model and image files to the city data inside saves, and to text exemplars, UI scripts and Lua.
 
