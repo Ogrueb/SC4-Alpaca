@@ -1,6 +1,6 @@
 # Built-in mods
 
-DLL mods patch the original `SimCity 4.exe` and cannot patch Alpaca. Alpaca has the features of the DLLs below built in instead. This is the complete list for Alpaca 1.0. The 64-bit build loads none of the existing DLL mods. The 32-bit build also loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Most DLL mods patch the original program instead: in either build they do nothing unless they are on the built-in list, so keep the original game for those. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
+DLL mods patch the original `SimCity 4.exe` and cannot patch Alpaca. Alpaca has the features of the DLLs below built in instead. This is the complete list for Alpaca 1.0.1. The 64-bit build loads none of the existing DLL mods. The 32-bit build also loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Most DLL mods patch the original program instead: in either build they do nothing unless they are on the built-in list, so keep the original game for those. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
 
 `SC4A-features.log` in `Documents\SimCity 4` (32-bit build: `SC4A-32-features.log`) lists every built-in feature at each start, on or off, with the reason.
 
@@ -11,7 +11,7 @@ These are on whether or not the DLL is in your Plugins folder. You do not need t
 | DLL | What Alpaca has built in | Author and source |
 | --- | --- | --- |
 | `SC4Fix.dll` | Prop pox fix, puzzle piece crash fix, DLLs kept loaded at exit | [nsgomez/sc4fix](https://github.com/nsgomez/sc4fix) |
-| `SC4DBPFLoading.dll` | Faster plugin index, loose plugin files in subfolders, pack IDs shown in hex. Not built in: its faster decoder and its support for long file paths | [0xC0000054/sc4-dbpf-loading](https://github.com/0xC0000054/sc4-dbpf-loading) |
+| `SC4DBPFLoading.dll` | Faster plugin index, loose plugin files in subfolders, long file paths, pack IDs shown in hex. Not built in: its faster decoder | [0xC0000054/sc4-dbpf-loading](https://github.com/0xC0000054/sc4-dbpf-loading) |
 | `SC4ResourceLoadingHooks.dll` | Exemplar patches applied at load | [0xC0000054/sc4-resource-loading-hooks](https://github.com/0xC0000054/sc4-resource-loading-hooks) |
 | `SC4LoadCache.dll` | Faster city loads | [caspervg/sc4-load-cache](https://github.com/caspervg/sc4-load-cache) |
 | `SC4CrashFixes.dll` | Sound thread crash, two crashes at exit | [caspervg/sc4-crash-fixes](https://github.com/caspervg/sc4-crash-fixes) |

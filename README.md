@@ -37,7 +37,7 @@ The installers are not signed. Windows shows "Windows protected your PC": choose
 - **Fewer crashes.** The 64-bit builds guard the original's known crashes and write an emergency save of your city if one still happens.
 - **Modern display.** Any resolution, widescreen, borderless full screen, a UI scale, and the city drawn at your screen's true resolution.
 - **Community fixes built in.** The fixes players install as DLL mods today are part of the program and on by default.
-- **Mod features built in.** The features of NAM, Submenus, More Building Styles and other common DLL mods switch on when their DLL is in your Plugins folder. Plugin files (`.dat`, `.SC4Lot`, `.SC4Model`, `.SC4Desc`) work as before.
+- **Mod features built in.** The features of NAM, Submenus, More Building Styles and other common DLL mods switch on when their DLL is in your Plugins folder. Plugin files (`.dat`, `.SC4Lot`, `.SC4Model`, `.SC4Desc`) work as before, and so does a Plugins folder set up by sc4pac.
 - **Extras.** Realistic bridge and power line shadows, longer holiday effects, cars making real trips, optional longer-lasting traffic, no frame-rate cap, faster loading and saving.
 - **An interface for new mods.** Both builds, the 64-bit one included, load plugins written for Alpaca's [extension interface](EXTENSION-INTERFACE.md). It is experimental. The 64-bit build cannot load the existing DLL mods. The 32-bit build also loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Most DLL mods patch the original program instead: in either build they do nothing unless they are on the built-in list, so keep the original game for those.
 - **Old online code off.** The game's 2003 network code is switched off.
@@ -55,7 +55,7 @@ The extras, the fixes and the mod features are optional: each has a switch in th
 
 ## Source code
 
-Alpaca is built from the source of **Project Vicuña**, which is free software under GPL-3.0-or-later. Each release names the Vicuña version it was built from (Alpaca 1.0 is built from Project Vicuña 1.0). To read, build or change the code, go to [Project Vicuña](https://gitlab.com/GlassBridge/project_vicuna). This repository holds only the releases, the player documents and the issue tracker, which also takes reports about building from source.
+Alpaca is built from the source of **Project Vicuña**, which is free software under GPL-3.0-or-later. Each release names the Vicuña version it was built from (Alpaca 1.0.1 is built from Project Vicuña 1.0.1). To read, build or change the code, go to [Project Vicuña](https://gitlab.com/GlassBridge/project_vicuna). This repository holds only the releases, the player documents and the issue tracker, which also takes reports about building from source.
 
 The downloads bundle third-party tools and libraries (LLVM's linker, Python, SDL 3, scvk); their licences are inside each download.
 
