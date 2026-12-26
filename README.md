@@ -62,6 +62,8 @@ The downloads bundle third-party tools and libraries (LLVM's linker, Python, SDL
 ## Acknowledgements
 
 - **The plugin authors** whose work is built into Alpaca: nsgomez (SC4Fix), Null 45 (0xC0000054), memo33, caspervg, Spamoidutout, the NAM Team and the CAM Team. See [Built-in mods](BUILT-IN-MODS.md) for what each one gave.
+- **[SimCity4-Decomp](https://github.com/ploppable-llama/SimCity4-Decomp)**, which rebuilds the same Windows program byte for byte. Its matched functions were read side by side with Project Vicuña's to find where ours behaved differently from the original. Each difference was then confirmed in the original's machine code and corrected from that. More than eighty faults were found and fixed this way. None of its code is in Alpaca. Its finding that the GOG and Steam copies hold the same program led to our own tool that accepts either copy.
+- **Avenue**, a Rust port of the game under GPL-3.0, since taken offline. Its notes on faults in the original game led to seven of Alpaca's crash and data-loss guards and to the eleven optional fixes behind the `GameplayFixes` switch. Its test scenarios, run on the original game and on ours, led to four fixes of faults in our own code. None of its code is in Alpaca.
 - **The Simtropolis members** who shared their cities and regions, which gave great test cases for bugs and performance testing.
 - **The SimCity 4 community**, which has kept this game alive, documented and worth playing for more than twenty years.
 - **Anthropic**, for the extra tokens that brought the work to completion by the end of 2026.
