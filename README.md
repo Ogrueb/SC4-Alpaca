@@ -11,7 +11,7 @@ Get the newest release from the [Releases page](https://github.com/Ogrueb/SC4-Al
 | Download | For | What it is |
 | --- | --- | --- |
 | Windows, 64-bit (modern) | Most players | Any resolution, borderless full screen, UI scale, Vulkan, crash guards, new features |
-| Windows, 32-bit (baseline) | Comparing with the original, other DLL mods, PCs without Vulkan | Behaves like the original 1.1.641, bugs included; DirectX 7 and software rendering |
+| Windows, 32-bit (baseline) | Comparing with the original, DLL mods that use only the game's own plugin interface, PCs without Vulkan | Behaves like the original 1.1.641, bugs included; DirectX 7 and software rendering |
 | Linux, 64-bit (beta) | Linux players | The modern build as a native program, no Wine. Beta: not yet tried on real hardware |
 
 The two Windows builds can be installed side by side. They share your cities and plugins, and each keeps its own settings.
@@ -39,7 +39,7 @@ The installers are not signed. Windows shows "Windows protected your PC": choose
 - **Community fixes built in.** The fixes players install as DLL mods today are part of the program and on by default.
 - **Mod features built in.** The features of NAM, Submenus, More Building Styles and other common DLL mods switch on when their DLL is in your Plugins folder. Plugin files (`.dat`, `.SC4Lot`, `.SC4Model`, `.SC4Desc`) work as before.
 - **Extras.** Realistic bridge and power line shadows, longer holiday effects, cars making real trips, optional longer-lasting traffic, no frame-rate cap, faster loading and saving.
-- **An interface for new mods.** Both builds, the 64-bit one included, load plugins written for Alpaca's [extension interface](EXTENSION-INTERFACE.md). It is experimental. The 64-bit build cannot load the existing DLL mods, which patch the original exe.
+- **An interface for new mods.** Both builds, the 64-bit one included, load plugins written for Alpaca's [extension interface](EXTENSION-INTERFACE.md). It is experimental. The 64-bit build cannot load the existing DLL mods. The 32-bit build also loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Most DLL mods patch the original program instead: in either build they do nothing unless they are on the built-in list, so keep the original game for those.
 - **Old online code off.** The game's 2003 network code is switched off.
 - **A faithful mode.** One switch makes everything behave as the original would with your installed DLLs.
 

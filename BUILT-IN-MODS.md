@@ -1,51 +1,51 @@
 # Built-in mods
 
-DLL mods patch the original `SimCity 4.exe` and cannot patch Alpaca. Alpaca has the features of the DLLs below built in instead. This is the complete list for Alpaca 1.0. An existing DLL mod that is not listed does nothing in the 64-bit build. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
+DLL mods patch the original `SimCity 4.exe` and cannot patch Alpaca. Alpaca has the features of the DLLs below built in instead. This is the complete list for Alpaca 1.0. The 64-bit build loads none of the existing DLL mods. The 32-bit build also loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Most DLL mods patch the original program instead: in either build they do nothing unless they are on the built-in list, so keep the original game for those. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
 
 `SC4A-features.log` in `Documents\SimCity 4` (32-bit build: `SC4A-32-features.log`) lists every built-in feature at each start, on or off, with the reason.
 
 ## Always on: fixes
 
-These are on whether or not the DLL is in your Plugins folder. You do not need the DLLs. `CommunityFixes=off` in the settings file switches the whole group off.
+These are on whether or not the DLL is in your Plugins folder. You do not need the DLLs. `CommunityFixes=off` in the settings file switches the whole group off. In the 64-bit build the crash fixes stay on regardless.
 
-| DLL | What Alpaca has built in |
-| --- | --- |
-| `SC4Fix.dll` | Prop pox fix, puzzle piece crash fix, DLLs kept loaded at exit |
-| `SC4DBPFLoading.dll` | Faster plugin scan, long file paths |
-| `SC4ResourceLoadingHooks.dll` | Exemplar patches applied at load |
-| `SC4LoadCache.dll` | Faster city loads |
-| `SC4CrashFixes.dll` | Sound thread crash, two crashes at exit |
-| `SC4SIM.dll`, `SC4SeaportDemandCapFix.dll` | Trip capacity by wealth, port upgrades, seaport demand caps, funding sliders |
-| `SC4DjemFix.dll` | No jagged edges on steep terrain |
-| `SC4SeasonJumper.dll` | Seasonal props visible at once in their season |
-| `SC4CPUOptions.dll` | CPU core and priority settings, simulation tick cap |
-| `SC4GraphicsOptions.dll`, `SC4FullScreen32Bit.dll` | Resolution, window mode and intro as settings; 32-bit colour in full screen |
-| `memo.thumbnail-fix.dll` | Region thumbnails drawn whole at high resolutions |
-| `memo.transparent-texture-fix.dll` | No “water bug” under lots with overlay textures |
-| `memo.lua-sandbox.dll` | Lua scripts cannot reach files or the shell |
+| DLL | What Alpaca has built in | Author and source |
+| --- | --- | --- |
+| `SC4Fix.dll` | Prop pox fix, puzzle piece crash fix, DLLs kept loaded at exit | [nsgomez/sc4fix](https://github.com/nsgomez/sc4fix) |
+| `SC4DBPFLoading.dll` | Faster plugin index, loose plugin files in subfolders, pack IDs shown in hex. Not built in: its faster decoder and its support for long file paths | [0xC0000054/sc4-dbpf-loading](https://github.com/0xC0000054/sc4-dbpf-loading) |
+| `SC4ResourceLoadingHooks.dll` | Exemplar patches applied at load | [0xC0000054/sc4-resource-loading-hooks](https://github.com/0xC0000054/sc4-resource-loading-hooks) |
+| `SC4LoadCache.dll` | Faster city loads | [caspervg/sc4-load-cache](https://github.com/caspervg/sc4-load-cache) |
+| `SC4CrashFixes.dll` | Sound thread crash, two crashes at exit | [caspervg/sc4-crash-fixes](https://github.com/caspervg/sc4-crash-fixes) |
+| `SC4SIM.dll`, `SC4SeaportDemandCapFix.dll` | Trip capacity by wealth, port upgrades, seaport demand caps, funding sliders | [CAMTeam/SC4-System-Integration-Module](https://github.com/CAMTeam/SC4-System-Integration-Module) |
+| `SC4DjemFix.dll` | No jagged edges on steep terrain | [caspervg/sc4-djem-fix](https://github.com/caspervg/sc4-djem-fix) |
+| `SC4SeasonJumper.dll` | Seasonal props visible at once in their season | [caspervg/sc4-season-jumper](https://github.com/caspervg/sc4-season-jumper) |
+| `SC4CPUOptions.dll` | CPU core and priority settings, simulation tick cap. Not built in: its parallel render cull | [0xC0000054/sc4-cpu-options](https://github.com/0xC0000054/sc4-cpu-options) |
+| `SC4GraphicsOptions.dll`, `SC4FullScreen32Bit.dll` | Resolution, window mode and intro as settings; 32-bit colour in full screen | [0xC0000054/sc4-graphics-options](https://github.com/0xC0000054/sc4-graphics-options) |
+| `memo.thumbnail-fix.dll` | Region thumbnails drawn whole at high resolutions | [memo33/sc4-thumbnail-fix-dll](https://github.com/memo33/sc4-thumbnail-fix-dll) |
+| `memo.transparent-texture-fix.dll` | No “water bug” under lots with overlay textures | [memo33/transparent-texture-fix-dll](https://github.com/memo33/transparent-texture-fix-dll) |
+| `memo.lua-sandbox.dll` | Lua scripts cannot reach files or the shell. Its `AllowReadingFiles` setting is not read | [memo33/sc4-lua-sandbox-dll](https://github.com/memo33/sc4-lua-sandbox-dll) |
 
 ## On when the DLL is in Plugins: features
 
 Leave the DLL and its ini file in your Plugins folder. Alpaca sees the file, switches its own copy of the feature on and reads the DLL’s ini settings.
 
-| DLL | What Alpaca has built in |
-| --- | --- |
-| `NAM.dll` | The Network Addon Mod’s code features, each following its `NAM.ini` switch: RUL2 engine, diagonal streets, no auto-connect, tunnels for street, RHW and light rail, ferry clearance, network slopes, FLEX puzzle pieces, commute loop fix, zones along RHW, vertical path separation, dual-network transit, transport menus, bridge abutments, parallel bridges, RHW on the regional map, keyboard shortcuts |
-| `memo.submenus.dll` | Submenus in the build menus |
-| `SC4MoreBuildingStyles.dll` | Any number of building styles |
-| `memo.3dcamera.dll` | CameraYaw and CameraPitch cheats |
-| `SC4QueryUIHooks.dll` | Shift-click copies a lot or flora into the placement tool; extra query window values |
-| `SC4DataViewExtensions.dll` | Park, landmark and transient aura data views, moisture view |
-| `SC4DataViewHelper.dll` | Thicker coverage rings; schools and hospitals flash by state in the data views |
-| `SC4BulldozeExtensions.dll` | Flora-only, network-only and diagonal bulldoze modes |
-| `SC4LuaExtensions.dll` | Extra Lua functions and logging for game scripts |
-| `SC4AdaptiveLotsDll.dll` | Lots that adapt to the network piece under the cursor |
-| `AdvancedWaterManagement.dll` | Water building efficiency in the query window |
-| `SC4DisableFpsLimits.dll` | No frame-rate caps (always on in the 64-bit build) |
-| `SC4DisableDemolitionAnimation.dll` | No demolition animation for small buildings |
-| `SC4DisableLotPlopSmoke.dll` | No smoke when a lot is placed |
-| `SC4DisableNetworkConstructionSounds.dll` | No construction crew sounds |
+| DLL | What Alpaca has built in | Author and source |
+| --- | --- | --- |
+| `NAM.dll` | The Network Addon Mod’s code features, each following its `NAM.ini` switch: RUL2 engine, diagonal streets, no auto-connect, tunnels for street, RHW and light rail, ferry clearance, network slopes, FLEX puzzle pieces, commute loop fix, zones along RHW, vertical path separation, dual-network transit, transport menus, bridge abutments, parallel bridges, RHW on the regional map, keyboard shortcuts | [NAMTeam/nam-dll](https://github.com/NAMTeam/nam-dll) |
+| `memo.submenus.dll` | Submenus in the build menus | [memo33/submenus-dll](https://github.com/memo33/submenus-dll) |
+| `SC4MoreBuildingStyles.dll` | Any number of building styles | [0xC0000054/sc4-more-building-styles](https://github.com/0xC0000054/sc4-more-building-styles) |
+| `memo.3dcamera.dll` | CameraYaw and CameraPitch cheats | [memo33/sc4-3d-camera-dll](https://github.com/memo33/sc4-3d-camera-dll) |
+| `SC4QueryUIHooks.dll` | Shift-click copies a lot or flora into the placement tool; extra query window values | [0xC0000054/sc4-query-ui-hooks](https://github.com/0xC0000054/sc4-query-ui-hooks) |
+| `SC4DataViewExtensions.dll` | Park, landmark and transient aura data views, moisture view | [0xC0000054/sc4-data-view-extensions](https://github.com/0xC0000054/sc4-data-view-extensions) |
+| `SC4DataViewHelper.dll` | Thicker coverage rings; schools and hospitals flash by state in the data views | [Spamoidutout/SC4DataViewHelper](https://github.com/Spamoidutout/SC4DataViewHelper) |
+| `SC4BulldozeExtensions.dll` | Flora-only, network-only and diagonal bulldoze modes | [0xC0000054/sc4-bulldoze-extensions](https://github.com/0xC0000054/sc4-bulldoze-extensions) |
+| `SC4LuaExtensions.dll` | Extra Lua functions and logging for game scripts | [0xC0000054/sc4-lua-extensions](https://github.com/0xC0000054/sc4-lua-extensions) |
+| `SC4AdaptiveLotsDll.dll` | Lots that adapt to the network piece under the cursor | [caspervg/sc4-adaptive-lots-dll](https://github.com/caspervg/sc4-adaptive-lots-dll) |
+| `AdvancedWaterManagement.dll` | Water building efficiency in the query window | [0xC0000054/sc4-advanced-water-management](https://github.com/0xC0000054/sc4-advanced-water-management) |
+| `SC4DisableFpsLimits.dll` | No frame-rate caps (always on in the 64-bit build). Its `MaxFPS` setting is not read; the default is used | [caspervg/sc4-disable-fps-limits](https://github.com/caspervg/sc4-disable-fps-limits) |
+| `SC4DisableDemolitionAnimation.dll` | No demolition animation for small buildings | [0xC0000054/sc4-disable-demolition-animation](https://github.com/0xC0000054/sc4-disable-demolition-animation) |
+| `SC4DisableLotPlopSmoke.dll` | No smoke when a lot is placed | [0xC0000054/sc4-disable-lot-plop-smoke](https://github.com/0xC0000054/sc4-disable-lot-plop-smoke) |
+| `SC4DisableNetworkConstructionSounds.dll` | No construction crew sounds | [0xC0000054/sc4-disable-network-construction-sounds](https://github.com/0xC0000054/sc4-disable-network-construction-sounds) |
 
 Each feature can also be set by hand under `[Features]` in the settings file; the names are in the features log. `Faithful=1` makes every feature, the fixes included, follow the DLLs in Plugins as the original would.
 
-Thanks to the authors of these mods. Their work is why these features exist.
+Thanks to the authors of these mods. Their work is why these features exist. Alpaca reimplements each feature from the mod's documented behaviour; the links lead to the authors' own projects.
