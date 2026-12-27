@@ -4,6 +4,8 @@
 
 A DLL mod that is not on this page does nothing in Alpaca, with one exception: the 32-bit build loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info, from the top level of Plugins only. Keep the original game for the rest. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
 
+Extended Terrain and Regional Supply and Demand are not built in. In the 64-bit build their files do no harm, but they do nothing: a terrain mod made for Extended Terrain shows its Tropical terrain only, and mods that use the regional supply read every amount as 0. Buildings you add or demolish in the 64-bit build are not counted in the regional supply, so keep a region that uses it on the original game.
+
 `SC4A-features.log` in `Documents\SimCity 4` (32-bit build: `SC4A-32-features.log`) lists every built-in feature at each start, on or off, with the reason.
 
 ## Always on: fixes

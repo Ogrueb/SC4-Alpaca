@@ -17,6 +17,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | Issue | What to do |
 | --- | --- |
 | A DLL mod that is not on the [built-in list](BUILT-IN-MODS.md) does nothing. The features of the mods on the list (NAM, Submenus, More Building Styles and others, 30 in all) work | A DLL mod that uses only the game's own plugin interface, such as SC4 Time Control or More Demand Info, loads in the 32-bit build. Keep the original game for other DLL mods |
+| Extended Terrain and Regional Supply and Demand are not built in. A terrain mod made for Extended Terrain shows its Tropical terrain only. Mods that use the regional supply read every amount as 0, and buildings you add or demolish are not counted in it | Keep a region that uses the regional supply on the original game |
 | Menus and text are stretched at UI scales above 100 %, not redrawn sharp | Use 100 % for the sharpest UI |
 | On a 1920x1080 screen the UI scale stops at 150 % | Nothing |
 | Only the primary monitor is used | Make the desired monitor primary |
