@@ -1,6 +1,6 @@
 # Built-in mods
 
-**The features of the DLL mods on this page work in Alpaca, in both builds.** Keep your Plugins folder as it is. Alpaca does not run the DLL files, which patch the original `SimCity 4.exe`; it has their features built in and switches them on as described below. This is the complete list for Alpaca 1.0.2.
+**The features of the DLL mods on this page work in Alpaca, in both builds.** Keep your Plugins folder as it is. Alpaca does not run the DLL files, which patch the original `SimCity 4.exe`; it has their features built in and switches them on as described below. This is the complete list for Alpaca 1.0.3.
 
 A DLL mod that is not on this page does nothing in Alpaca, with one exception: the 32-bit build loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info, from the top level of Plugins only. Keep the original game for the rest. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
 

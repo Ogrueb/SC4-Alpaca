@@ -40,12 +40,14 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | A DLL mod that is not on the [built-in list](BUILT-IN-MODS.md) does nothing, unless it uses only the game's own plugin interface, such as SC4 Time Control and More Demand Info. The features of the mods on the list work | Keep the original game for other DLL mods |
 | The original’s 32-bit memory limit applies | Use the 64-bit build for very large plugin folders |
 | The game can rarely crash while leaving a city for the region screen. Seen once in five runs of one test, after the city had been saved, and never in 34 sessions on real Windows. The cause is not known yet | Start the game again; the city was saved before the crash when it was seen. If Exception Reports holds a new file, please send it. A fix is planned for 1.0.1 |
-| The hardware renderer (DirectX 7) can run poorly on some modern PCs, as the original does: on one laptop with integrated AMD graphics, at 1024x768 full screen, it was level with the original game, and the software renderer was faster when zoomed in (60 frames a second against 39 to 47). In our own tests the 32-bit build’s game code uses about 1.6 times the original’s processor time per frame, so it can be somewhat slower than the original; this has not been measured on a PC yet | Choose Renderer: Software in Graphics Options, or use the 64-bit build |
+| The hardware renderer (DirectX 7) can run poorly on some modern PCs, as the original does: on one laptop with integrated AMD graphics, at 1024x768 full screen, it was level with the original game, and the software renderer was faster when zoomed in (60 frames a second against 39 to 47). Since 1.0.3 the 32-bit build is built for speed; in our own tests its game code uses about 1.2 times the original’s processor time per frame, which has not been measured on a PC yet | Choose Renderer: Software in Graphics Options, or use the 64-bit build |
 
 ## Both builds
 
 | Issue | What to do |
 | --- | --- |
+| My Sim mode: a Sim that is on its way somewhere cannot be sent elsewhere with the dispatch tool, and one Sim got stuck after its car vanished, with thought bubbles cycling. Seen on one PC in 1.0.3; not yet looked into | Wait until the Sim has arrived before dispatching again |
+| My Sim mode: the U-Drive button beside the dispatch tool often does nothing. Seen on one PC in 1.0.3; not yet looked into | None known |
 | The window’s close button does nothing on the region screen | Quit from the menu |
 | The two “Internet Options” buttons on the region screen do nothing | Nothing; the sites are gone |
 | First start asks for your options again | Set them once |
