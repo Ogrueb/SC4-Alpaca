@@ -12,7 +12,7 @@ Get the newest release from the [Releases page](https://github.com/Ogrueb/SC4-Al
 | --- | --- | --- |
 | Windows, 64-bit (modern) | Most players | Any resolution, borderless full screen, UI scale, Vulkan, crash guards, new features |
 | Windows, 32-bit (baseline) | Comparing with the original, DLL mods that use only the game's own plugin interface, PCs without Vulkan | Behaves like the original 1.1.641, bugs included; DirectX 7 and software rendering |
-| Linux, 64-bit (beta) | Linux players | The modern build as a native program, no Wine. Not available for now: it quits when a city is opened. A fixed build will follow, see [Known issues](KNOWN-ISSUES.md#linux-beta) |
+| Linux, 64-bit (beta) | Linux players | The modern build as a native program, no Wine. Beta: not yet tried on real hardware |
 
 The two Windows builds can be installed side by side. They share your cities and plugins, and each keeps its own settings.
 

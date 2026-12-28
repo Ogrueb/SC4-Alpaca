@@ -58,10 +58,11 @@ Alpaca 1.0.4. This list has the accepted limits of the release and what was stil
 
 | Issue | What to do |
 | --- | --- |
-| The Linux beta of 1.0 to 1.0.4 quits when a city is opened. It has been removed from all releases until a fixed build is ready | If you already have it, start it with `./SC4A -MaxFPS:60` |
+| The earlier Linux betas, up to build `1.0.4-bd3d65fcc`, quit when a city is opened | Install the fixed Linux beta from the 1.0.4 release over it |
 
 ## Not yet tested
 
+- The Linux beta on real hardware.
 - PCs other than one AMD laptop with integrated Radeon graphics: no Nvidia or Intel GPU and no desktop card has run a build.
 - Long sessions on real Windows. The three-hour runs were in the cloud; on the one Windows PC the longest unattended 64-bit run was about 90 minutes, on an earlier build, and no 32-bit session ran longer than about 8 minutes.
 - Mod setups beyond NAM, CAM, Submenus and the built-in feature checks.
