@@ -12,7 +12,7 @@ Get the newest release from the [Releases page](https://github.com/Ogrueb/SC4-Al
 | --- | --- | --- |
 | Windows, 64-bit (modern) | Most players | Any resolution, borderless full screen, UI scale, Vulkan, crash guards, new features |
 | Windows, 32-bit (baseline) | Comparing with the original, DLL mods that use only the game's own plugin interface, PCs without Vulkan | Behaves like the original 1.1.641, bugs included; DirectX 7 and software rendering |
-| Linux, 64-bit (beta) | Linux players | The modern build as a native program, no Wine. Beta: not yet tried on real hardware |
+| Linux, 64-bit (beta) | Linux players | The modern build as a native program, no Wine. Beta: little tested on real PCs so far |
 
 The two Windows builds can be installed side by side. They share your cities and plugins, and each keeps its own settings.
 
@@ -55,7 +55,7 @@ The extras, the fixes and the mod features are optional: each has a switch in th
 
 ## Source code
 
-Alpaca is built from the source of **Project Vicuña**, which is free software under GPL-3.0-or-later. Each release names the Vicuña version it was built from (Alpaca 1.0.4 is built from Project Vicuña 1.0.4). To read, build or change the code, go to [Project Vicuña](https://gitlab.com/GlassBridge/project_vicuna). This repository holds only the releases, the player documents and the issue tracker, which also takes reports about building from source.
+Alpaca is built from the source of **Project Vicuña**, which is free software under GPL-3.0-or-later. Each release names the Vicuña version it was built from (Alpaca 1.0.5 is built from Project Vicuña 1.0.5). To read, build or change the code, go to [Project Vicuña](https://gitlab.com/GlassBridge/project_vicuna). This repository holds only the releases, the player documents and the issue tracker, which also takes reports about building from source.
 
 The downloads bundle third-party tools and libraries (LLVM's linker, Python, SDL 3, scvk); their licences are inside each download.
 
