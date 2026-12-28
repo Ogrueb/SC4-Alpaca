@@ -47,6 +47,7 @@ Alpaca 1.0.4. This list has the accepted limits of the release and what was stil
 
 | Issue | What to do |
 | --- | --- |
+| Renaming a city by changing only its capitals (“Oak” to “OAK”) deletes the city at the next save. The original game does the same. Fixed in the 64-bit version from the next release | Rename it to something different first, save, then rename it to the name you want |
 | The window’s close button does nothing on the region screen | Quit from the menu |
 | The two “Internet Options” buttons on the region screen do nothing | Nothing; the sites are gone |
 | First start asks for your options again | Set them once |
