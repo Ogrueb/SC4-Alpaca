@@ -54,6 +54,12 @@ Alpaca 1.0.4. This list has the accepted limits of the release and what was stil
 | Releases other than GOG and Steam 1.1.641 are refused | Someone has to provide that exe |
 | No software rendering in the 64-bit build. It always draws with Vulkan and does not offer the choice. The 32-bit build has software rendering, as the original | Use the 32-bit build on a PC whose graphics cannot run the 64-bit one |
 
+## Linux beta
+
+| Issue | What to do |
+| --- | --- |
+| The Linux beta of 1.0 to 1.0.4 quits when a city is opened. It has been removed from all releases until a fixed build is ready | If you already have it, start it with `./SC4A -MaxFPS:60` |
+
 ## Not yet tested
 
 - PCs other than one AMD laptop with integrated Radeon graphics: no Nvidia or Intel GPU and no desktop card has run a build.
