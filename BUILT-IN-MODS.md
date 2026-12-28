@@ -1,10 +1,10 @@
 # Built-in mods
 
-**The features of the DLL mods on this page work in Alpaca, in both builds.** Keep your Plugins folder as it is. Alpaca does not run the DLL files, which patch the original `SimCity 4.exe`; it has their features built in and switches them on as described below. This is the complete list for Alpaca 1.0.3.
+**The features of the DLL mods on this page work in Alpaca, in both builds.** Keep your Plugins folder as it is. Alpaca does not run the DLL files, which patch the original `SimCity 4.exe`; it has their features built in and switches them on as described below. This is the complete list for Alpaca 1.0.4.
 
 A DLL mod that is not on this page does nothing in Alpaca, with one exception: the 32-bit build loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info, from the top level of Plugins only. Keep the original game for the rest. New plugins written for the [extension interface](EXTENSION-INTERFACE.md) load in both builds.
 
-Extended Terrain and Regional Supply and Demand are not built in. In the 64-bit build their files do no harm, but they do nothing: a terrain mod made for Extended Terrain shows its Tropical terrain only, and mods that use the regional supply read every amount as 0. Buildings you add or demolish in the 64-bit build are not counted in the regional supply, so keep a region that uses it on the original game.
+The 64-bit build saves the regional supply of Regional Supply and Demand in the region's folder, as `RegionalSupplyData.dat`. Version 1.0 of the DLL looks for that file in `MySim`, in a folder that normally does not exist, so on the original game and in the 32-bit build the amounts start again each time you start the game.
 
 `SC4A-features.log` in `Documents\SimCity 4` (32-bit build: `SC4A-32-features.log`) lists every built-in feature at each start, on or off, with the reason.
 
@@ -39,6 +39,7 @@ Leave the DLL and its ini file in your Plugins folder, at the top level or in a 
 | `SC4MoreBuildingStyles.dll` | Any number of building styles | [0xC0000054/sc4-more-building-styles](https://github.com/0xC0000054/sc4-more-building-styles) |
 | `memo.3dcamera.dll` | CameraYaw and CameraPitch cheats | [memo33/sc4-3d-camera-dll](https://github.com/memo33/sc4-3d-camera-dll) |
 | `memo.better-trains.dll` | Each train engine chooses its own cars, their order and its length; rear carriages; long cars stay straight (new in 1.0.2) | [memo33/better-trains-dll](https://github.com/memo33/better-trains-dll) |
+| `SC4ExtendedTerrain.dll` | A terrain type for each region, from the types in `terrain.ini`: type `ExtendedTerrain` in the cheat box on the region screen. Keep `ExtendedTerrainUI.dat` too. Regions keep their choice between Alpaca and the original game (new in 1.0.4) | [0xC0000054/sc4-extended-terrain](https://github.com/0xC0000054/sc4-extended-terrain) |
 | `SC4QueryUIHooks.dll` | Shift-click copies a lot or flora into the placement tool; extra query window values | [0xC0000054/sc4-query-ui-hooks](https://github.com/0xC0000054/sc4-query-ui-hooks) |
 | `SC4DataViewExtensions.dll` | Park, landmark and transient aura data views, moisture view | [0xC0000054/sc4-data-view-extensions](https://github.com/0xC0000054/sc4-data-view-extensions) |
 | `SC4DataViewHelper.dll` | Thicker coverage rings; schools and hospitals flash by state in the data views | [Spamoidutout/SC4DataViewHelper](https://github.com/Spamoidutout/SC4DataViewHelper) |
@@ -49,6 +50,7 @@ Leave the DLL and its ini file in your Plugins folder, at the top level or in a 
 | `CustomBudgetDepartments.dll` | Budget departments and lines of a building’s own. Built into the 64-bit build; the 32-bit build runs the DLL itself (new in 1.0.2) | [0xC0000054/sc4-custom-budget-departments](https://github.com/0xC0000054/sc4-custom-budget-departments) |
 | `SC4CustomOrdinanceHost.dll` | Custom ordinances from ordinance exemplars in Plugins. Built into the 64-bit build; the 32-bit build runs the DLL itself (new in 1.0.2) | [0xC0000054/sc4-custom-ordinance-host](https://github.com/0xC0000054/sc4-custom-ordinance-host) |
 | `SC4LegalizeGamblingUpgrade.dll` | The Legalize Gambling ordinance pays by population and wealth. Built into the 64-bit build; the 32-bit build runs the DLL itself (new in 1.0.2) | [0xC0000054/sc4-legalize-gambling-ordinance-upgrade](https://github.com/0xC0000054/sc4-legalize-gambling-ordinance-upgrade) |
+| `SC4RegionalSupplyDemand.dll` | A pool of resources that all cities of a region share, for mods that use it. Built into the 64-bit build; the 32-bit build runs the DLL itself. Keep the mod's `RegionalSupplyDemand.dat` in Plugins (new in 1.0.4) | [0xC0000054/sc4-regional-supply-demand](https://github.com/0xC0000054/sc4-regional-supply-demand) |
 | `SC4DisableFpsLimits.dll` | No frame-rate caps (always on in the 64-bit build) | [caspervg/sc4-disable-fps-limits](https://github.com/caspervg/sc4-disable-fps-limits) |
 | `SC4DisableDemolitionAnimation.dll` | No demolition animation for small buildings | [0xC0000054/sc4-disable-demolition-animation](https://github.com/0xC0000054/sc4-disable-demolition-animation) |
 | `SC4DisableLotPlopSmoke.dll` | No smoke when a lot is placed | [0xC0000054/sc4-disable-lot-plop-smoke](https://github.com/0xC0000054/sc4-disable-lot-plop-smoke) |

@@ -1,6 +1,6 @@
 # Known issues
 
-Alpaca 1.0. This list has the accepted limits of the release and what was still open when it was built. To report something that is not here, see [SUPPORT.md](SUPPORT.md).
+Alpaca 1.0.4. This list has the accepted limits of the release and what was still open when it was built. To report something that is not here, see [SUPPORT.md](SUPPORT.md).
 
 ## Installer
 
@@ -16,8 +16,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 
 | Issue | What to do |
 | --- | --- |
-| A DLL mod that is not on the [built-in list](BUILT-IN-MODS.md) does nothing. The features of the mods on the list (NAM, Submenus, More Building Styles and others, 30 in all) work | A DLL mod that uses only the game's own plugin interface, such as SC4 Time Control or More Demand Info, loads in the 32-bit build. Keep the original game for other DLL mods |
-| Extended Terrain and Regional Supply and Demand are not built in. A terrain mod made for Extended Terrain shows its Tropical terrain only. Mods that use the regional supply read every amount as 0, and buildings you add or demolish are not counted in it | Keep a region that uses the regional supply on the original game |
+| A DLL mod that is not on the [built-in list](BUILT-IN-MODS.md) does nothing. The features of the mods on the list (NAM, Submenus, More Building Styles and others, 36 in all) work | A DLL mod that uses only the game's own plugin interface, such as SC4 Time Control or More Demand Info, loads in the 32-bit build. Keep the original game for other DLL mods |
 | Menus and text are stretched at UI scales above 100 %, not redrawn sharp | Use 100 % for the sharpest UI |
 | On a 1920x1080 screen the UI scale stops at 150 % | Nothing |
 | Only the primary monitor is used | Make the desired monitor primary |
@@ -32,7 +31,6 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | With real trips, the densest cities can reach the vehicle limit (four times the original’s), and some new cars are then left out | Nothing, or RealTrips=Off for the original’s traffic |
 | Right after a city loads, fewer vehicles have a trip until the traffic simulation finishes its round | Let the city run for some game months |
 | The deck shadow of a plain road bridge has slightly stepped edges | Nothing, or RealisticBridgeShadows=off for the original’s plain strip |
-| My Sim mode: a Sim sent somewhere with the dispatch tool can get stuck on arrival, with the car gone and thought bubbles cycling, and the U-Drive button then stops working for that Sim. Fixed for the next release | None known |
 
 ## 32-bit build
 
@@ -41,14 +39,14 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | It crashes where the original crashes, apart from the built-in community fixes | Use the 64-bit build |
 | A DLL mod that is not on the [built-in list](BUILT-IN-MODS.md) does nothing, unless it uses only the game's own plugin interface, such as SC4 Time Control and More Demand Info. The features of the mods on the list work | Keep the original game for other DLL mods |
 | The original’s 32-bit memory limit applies | Use the 64-bit build for very large plugin folders |
-| The game can rarely crash while leaving a city for the region screen. Seen once in five runs of one test, after the city had been saved, and never in 34 sessions on real Windows. The cause is not known yet | Start the game again; the city was saved before the crash when it was seen. If Exception Reports holds a new file, please send it. A fix is planned for 1.0.1 |
 | The hardware renderer (DirectX 7) can run poorly on some modern PCs, as the original does: on one laptop with integrated AMD graphics, at 1024x768 full screen, it was level with the original game, and the software renderer was faster when zoomed in (60 frames a second against 39 to 47). Since 1.0.3 the 32-bit build is built for speed; in our own tests its game code uses about 1.2 times the original’s processor time per frame, which has not been measured on a PC yet | Choose Renderer: Software in Graphics Options, or use the 64-bit build |
+| My Sim mode: a click elsewhere does not redirect a Sim who is already on the way, and the U-Drive button does nothing unless the Sim is at home, at work or driving a car. The original game does the same | Pick up the destination pin by its head and put it down in the new place, or use the 64-bit build, which redirects on a click and greys out the button when it can't be used |
+| The regional supply of Regional Supply and Demand 1.0 is not kept after you quit, as on the original game | Use the 64-bit build for a region that depends on it |
 
 ## Both builds
 
 | Issue | What to do |
 | --- | --- |
-| My Sim mode: a click elsewhere does not redirect a Sim who is already on the way, and the U-Drive button does nothing unless the Sim is at home, at work or driving a car. The original game does the same. From the next release the 64-bit version redirects on a click and greys out the button when it can't be used | Pick up the destination pin by its head and put it down in the new place |
 | The window’s close button does nothing on the region screen | Quit from the menu |
 | The two “Internet Options” buttons on the region screen do nothing | Nothing; the sites are gone |
 | First start asks for your options again | Set them once |

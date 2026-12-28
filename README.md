@@ -36,7 +36,7 @@ The installers are not signed. Windows shows "Windows protected your PC": choose
 
 - **Fewer crashes.** The 64-bit builds guard the original's known crashes and write an emergency save of your city if one still happens.
 - **Modern display.** Any resolution, widescreen, borderless full screen, a UI scale, and the city drawn at your screen's true resolution.
-- **Your DLL mods' features work.** Alpaca has the features of 34 common DLL mods, NAM among them, [built in](BUILT-IN-MODS.md), in both builds. Keep your Plugins folder as it is: when Alpaca finds NAM.dll, Submenus, More Building Styles or another DLL on the list anywhere in Plugins, it switches its own copy of that feature on and follows the DLL's ini file. The community fixes (SC4Fix, DBPF Loading and others) are always on and need no DLL.
+- **Your DLL mods' features work.** Alpaca has the features of 36 common DLL mods, NAM among them, [built in](BUILT-IN-MODS.md), in both builds. Keep your Plugins folder as it is: when Alpaca finds NAM.dll, Submenus, More Building Styles or another DLL on the list anywhere in Plugins, it switches its own copy of that feature on and follows the DLL's ini file. The community fixes (SC4Fix, DBPF Loading and others) are always on and need no DLL.
 - **Plugin files work as before.** `.dat`, `.SC4Lot`, `.SC4Model` and `.SC4Desc` files load as in the original, and so does a Plugins folder set up by sc4pac.
 - **Extras.** Realistic bridge and power line shadows, longer holiday effects, cars making real trips, optional longer-lasting traffic, no frame-rate cap, faster loading and saving.
 - **Other DLL mods, and new ones.** Alpaca does not run the DLL files themselves, because they patch the original program. A DLL mod that is not on the built-in list therefore does nothing, with one exception: the 32-bit build loads DLL mods that use only the game's own plugin interface, such as SC4 Time Control and More Demand Info. Keep the original game for the rest, or [ask for one to be built in](https://github.com/Ogrueb/SC4-Alpaca/issues/new/choose). New mods can use Alpaca's experimental [extension interface](EXTENSION-INTERFACE.md), which both builds load.
@@ -55,7 +55,7 @@ The extras, the fixes and the mod features are optional: each has a switch in th
 
 ## Source code
 
-Alpaca is built from the source of **Project Vicuña**, which is free software under GPL-3.0-or-later. Each release names the Vicuña version it was built from (Alpaca 1.0.3 is built from Project Vicuña 1.0.3). To read, build or change the code, go to [Project Vicuña](https://gitlab.com/GlassBridge/project_vicuna). This repository holds only the releases, the player documents and the issue tracker, which also takes reports about building from source.
+Alpaca is built from the source of **Project Vicuña**, which is free software under GPL-3.0-or-later. Each release names the Vicuña version it was built from (Alpaca 1.0.4 is built from Project Vicuña 1.0.4). To read, build or change the code, go to [Project Vicuña](https://gitlab.com/GlassBridge/project_vicuna). This repository holds only the releases, the player documents and the issue tracker, which also takes reports about building from source.
 
 The downloads bundle third-party tools and libraries (LLVM's linker, Python, SDL 3, scvk); their licences are inside each download.
 
