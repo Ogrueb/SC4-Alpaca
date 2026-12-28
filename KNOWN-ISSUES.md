@@ -32,6 +32,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 | With real trips, the densest cities can reach the vehicle limit (four times the original’s), and some new cars are then left out | Nothing, or RealTrips=Off for the original’s traffic |
 | Right after a city loads, fewer vehicles have a trip until the traffic simulation finishes its round | Let the city run for some game months |
 | The deck shadow of a plain road bridge has slightly stepped edges | Nothing, or RealisticBridgeShadows=off for the original’s plain strip |
+| My Sim mode: a Sim sent somewhere with the dispatch tool can get stuck on arrival, with the car gone and thought bubbles cycling, and the U-Drive button then stops working for that Sim. Fixed for the next release | None known |
 
 ## 32-bit build
 
@@ -47,8 +48,7 @@ Alpaca 1.0. This list has the accepted limits of the release and what was still 
 
 | Issue | What to do |
 | --- | --- |
-| My Sim mode: a Sim that is on its way somewhere cannot be sent elsewhere with the dispatch tool, and one Sim got stuck after its car vanished, with thought bubbles cycling. Seen on one PC in 1.0.3; not yet looked into | Wait until the Sim has arrived before dispatching again |
-| My Sim mode: the U-Drive button beside the dispatch tool often does nothing. Seen on one PC in 1.0.3; not yet looked into | None known |
+| My Sim mode: a click elsewhere does not redirect a Sim who is already on the way, and the U-Drive button does nothing unless the Sim is at home, at work or driving a car. The original game does the same. From the next release the 64-bit version redirects on a click and greys out the button when it can't be used | Pick up the destination pin by its head and put it down in the new place |
 | The window’s close button does nothing on the region screen | Quit from the menu |
 | The two “Internet Options” buttons on the region screen do nothing | Nothing; the sites are gone |
 | First start asks for your options again | Set them once |
