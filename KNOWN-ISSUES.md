@@ -33,6 +33,7 @@ Alpaca 1.0.5. This list has the accepted limits of the release and what was stil
 | A city with a damaged file is refused with “Error loading city”, also when the original game or an earlier version opens it with parts missing | Restore a backup, or try a copy of the region in the 32-bit build |
 | Dragging a fire or police dispatch marker that is already on the map can crash the game, with or without mods. Fixed for the next release | Leave a placed marker where it is |
 | With real trips, the game can crash after you click a car with the normal query button, while the car’s route is showing and time is running. A fix is planned for the next release | Use the route query button to look at a car’s trip, or turn real trips off with `RealTrips=Off` under `[GraphicsOptions]` in `SC4A.ini` |
+| When a riot breaks out, the game can crash, with or without mods. Fixed for the next release | Save often, and keep the mayor rating up in every part of the city: riots start where it is very low. The 32-bit build does not have this bug |
 | The deck shadow of a plain road bridge has slightly stepped edges | Nothing, or RealisticBridgeShadows=off for the original’s plain strip |
 
 ## 32-bit build
