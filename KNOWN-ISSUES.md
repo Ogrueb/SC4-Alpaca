@@ -31,6 +31,7 @@ Alpaca 1.0.5. This list has the accepted limits of the release and what was stil
 | With real trips, the densest cities can reach the vehicle limit (four times the original’s), and some new cars are then left out | Nothing, or RealTrips=Off for the original’s traffic |
 | Right after a city loads, fewer vehicles have a trip until the traffic simulation finishes its round | Let the city run for some game months |
 | A city with a damaged file is refused with “Error loading city”, also when the original game or an earlier version opens it with parts missing | Restore a backup, or try a copy of the region in the 32-bit build |
+| Dragging a fire or police dispatch marker that is already on the map can crash the game, with or without mods. Fixed for the next release | Leave a placed marker where it is |
 | The deck shadow of a plain road bridge has slightly stepped edges | Nothing, or RealisticBridgeShadows=off for the original’s plain strip |
 
 ## 32-bit build
