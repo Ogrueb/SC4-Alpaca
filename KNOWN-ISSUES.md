@@ -32,6 +32,7 @@ Alpaca 1.0.5. This list has the accepted limits of the release and what was stil
 | Right after a city loads, fewer vehicles have a trip until the traffic simulation finishes its round | Let the city run for some game months |
 | A city with a damaged file is refused with “Error loading city”, also when the original game or an earlier version opens it with parts missing | Restore a backup, or try a copy of the region in the 32-bit build |
 | Dragging a fire or police dispatch marker that is already on the map can crash the game, with or without mods. Fixed for the next release | Leave a placed marker where it is |
+| With real trips, the game can crash after you click a car with the normal query button, while the car’s route is showing and time is running. A fix is planned for the next release | Use the route query button to look at a car’s trip, or turn real trips off with `RealTrips=Off` under `[GraphicsOptions]` in `SC4A.ini` |
 | The deck shadow of a plain road bridge has slightly stepped edges | Nothing, or RealisticBridgeShadows=off for the original’s plain strip |
 
 ## 32-bit build
