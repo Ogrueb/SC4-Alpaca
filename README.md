@@ -10,7 +10,7 @@ Get the newest release from the [Releases page](https://github.com/Ogrueb/SC4-Al
 
 | Download | For | What it is |
 | --- | --- | --- |
-| Windows, 64-bit (modern) | Most players | No memory patch needed, safer saves, crash guards, any resolution and UI scale, new features |
+| Windows, 64-bit (modern) | Most players | Any resolution and UI scale, crash guards, safer saves, no memory patch needed, new features |
 | Windows, 32-bit (baseline) | Comparing with the original, DLL mods that use only the game's own plugin interface, PCs without Vulkan | Behaves like the original 1.1.641, bugs included; DirectX 7 and software rendering |
 | Linux, 64-bit (beta) | Linux players | The modern build as a native program, no Wine. Beta: little tested on real PCs so far |
 
@@ -20,9 +20,10 @@ The installers are not signed. Windows shows "Windows protected your PC": choose
 
 ## Why the 64-bit build
 
+- **Modern display and interface.** Any resolution, widescreen, borderless full screen, a UI scale up to 200 %, and the city drawn at your screen's true resolution, at your display's refresh rate when your PC keeps up.
+- **Stability.** The original's known crashes are guarded in the program itself, and `-CPUCount:1` is not needed.
+- **Crash and save handling.** A crash writes an emergency copy of your city first. A save that cannot finish leaves you the city you had, and a damaged city is refused instead of opening empty.
 - **No memory patch needed.** The original as sold can use 2 GB of memory, and 4 GB with the 4 GB patch. The 64-bit build has neither limit.
-- **Safer saves.** A save that cannot finish leaves you the city you had. A damaged city is refused instead of opening empty, and a crash writes an emergency copy of your city first.
-- **Crash guards.** The original's known crashes are guarded in the program itself, and `-CPUCount:1` is not needed.
 
 **What you give up.** A DLL mod whose features are not [built in](BUILT-IN-MODS.md) does nothing in the 64-bit build. It also needs a graphics driver with Vulkan, uses more memory than the original for the same city, and is young: see the [known issues](KNOWN-ISSUES.md). Back up your regions before the first run.
 
@@ -42,7 +43,6 @@ The installers are not signed. Windows shows "Windows protected your PC": choose
 
 ## What is different from the original
 
-- **Modern display.** Any resolution, widescreen, borderless full screen, a UI scale, and the city drawn at your screen's true resolution.
 - **Your DLL mods' features work.** Alpaca has the features of 36 common DLL mods, NAM among them, [built in](BUILT-IN-MODS.md), in both builds. Keep your Plugins folder as it is: when Alpaca finds NAM.dll, Submenus, More Building Styles or another DLL on the list anywhere in Plugins, it switches its own copy of that feature on and follows the DLL's ini file. The community fixes (SC4Fix, DBPF Loading and others) are always on and need no DLL.
 - **Plugin files work as before.** `.dat`, `.SC4Lot`, `.SC4Model` and `.SC4Desc` files load as in the original, and so does a Plugins folder set up by sc4pac.
 - **Extras.** Realistic bridge and power line shadows, longer holiday effects, cars making real trips, optional longer-lasting traffic, no frame-rate cap, faster loading and saving.
