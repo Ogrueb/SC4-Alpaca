@@ -6,7 +6,7 @@ Alpaca 1.0 is the first release: a faithful 32-bit baseline, a 64-bit modern bui
 
 - **Linux out of beta.** Test the native Linux build on real PCs and graphics cards, fix what turns up, and drop the beta label.
 - **Speed.** Group the renderer's draw calls so less of each frame goes to handing work to the graphics card. Then load and save times, 4K displays and late-game cities.
-- **Sharper menus and text.** At UI scales above 100 % the city is drawn at true resolution but menus and text are scaled up. Draw them sharp as well.
+- **Sharper window art.** Since 1.0.6 menu text is drawn sharp at UI scales above 100 %. Icons and window frames are still enlarged, through a sharpening filter. Draw them at full size as well.
 
 ## Compatibility
 
@@ -30,4 +30,4 @@ These change nothing a player sees at first, but make the project easier to main
 
 ## Already done since this list began
 
-First planned for after 1.0, now in it: the city at true resolution, native Linux, cars making real trips, longer-lasting traffic, lifted frame-rate caps, faster loading and saving, and software rendering in the 32-bit build.
+First planned for after 1.0, now in it: the city at true resolution, native Linux, cars making real trips, longer-lasting traffic, lifted frame-rate caps, faster loading and saving, software rendering in the 32-bit build, sharp menu text above 100 % UI scale, an autosave, and following a trip from door to door.
